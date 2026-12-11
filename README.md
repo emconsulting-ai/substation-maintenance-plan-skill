@@ -27,6 +27,10 @@ Os scripts também rodam isoladamente; veja o `SKILL.md` para comandos e depend�
 
 - `SKILL.md`
 
+## Mais skills: O&M de subestações e usinas solares
+
+A pasta [om-skills](om-skills/README.md) traz 31 skills com conteúdo ilustrativo, cada uma [documentada](om-skills/docs/README.md).
+
 ## Privacidade
 
 Todos os exemplos, parâmetros e nomes deste repositório são fictícios ou foram anonimizados. Nenhum dado de cliente está incluído.
