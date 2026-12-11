@@ -1,0 +1,35 @@
+{
+ "slug": "areas-externas",
+ "nome": "Áreas externas",
+ "aviso": "Conteúdo genérico e ilustrativo. Substitua pelas atividades do seu plano de manutenção e do fabricante, com validação de engenharia, antes de usar em campo.",
+ "fichas": {
+  "inspecao": {
+   "titulo": "Inspeção visual",
+   "periodicidade": "Mensal",
+   "itens": [
+    "Observar altura da vegetação",
+    "Verificar vias de acesso",
+    "Conferir drenagem",
+    "Checar erosões"
+   ]
+  },
+  "preventiva": {
+   "titulo": "Manutenção preventiva",
+   "periodicidade": "Anual",
+   "itens": [
+    "Roçar vegetação",
+    "Desobstruir drenos",
+    "Recompor cascalho"
+   ]
+  },
+  "preditiva": {
+   "titulo": "Manutenção preditiva e ensaios",
+   "periodicidade": "Anual",
+   "itens": [
+    "Mapear erosão por drone",
+    "Avaliar sombreamento",
+    "Inspecionar após chuvas intensas"
+   ]
+  }
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "slug": "linhas-transmissao",
+ "nome": "Linhas de transmissão",
+ "aviso": "Conteúdo genérico e ilustrativo. Substitua pelas atividades do seu plano de manutenção e do fabricante, com validação de engenharia, antes de usar em campo.",
+ "fichas": {
+  "inspecao": {
+   "titulo": "Inspeção visual",
+   "periodicidade": "Mensal",
+   "itens": [
+    "Inspecionar faixa de servidão",
+    "Observar cabos e emendas",
+    "Verificar isoladores quebrados",
+    "Conferir sinalização das estruturas"
+   ]
+  },
+  "preventiva": {
+   "titulo": "Manutenção preventiva",
+   "periodicidade": "Anual",
+   "itens": [
+    "Substituir ferragens danificadas",
+    "Roçar a faixa",
+    "Tratar corrosão nas estruturas"
+   ]
+  },
+  "preditiva": {
+   "titulo": "Manutenção preditiva e ensaios",
+   "periodicidade": "Anual",
+   "itens": [
+    "Termografar emendas",
+    "Medir resistência de pé de torre",
+    "Inspecionar cabos com drone"
+   ]
+  }
+ }
+}

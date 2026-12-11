@@ -1,0 +1,35 @@
+{
+ "slug": "gerador-diesel",
+ "nome": "Gerador diesel de emergência",
+ "aviso": "Conteúdo genérico e ilustrativo. Substitua pelas atividades do seu plano de manutenção e do fabricante, com validação de engenharia, antes de usar em campo.",
+ "fichas": {
+  "inspecao": {
+   "titulo": "Inspeção visual",
+   "periodicidade": "Mensal",
+   "itens": [
+    "Verificar nível de combustível e óleo",
+    "Observar vazamentos",
+    "Conferir bateria de partida",
+    "Checar líquido de arrefecimento"
+   ]
+  },
+  "preventiva": {
+   "titulo": "Manutenção preventiva",
+   "periodicidade": "Anual",
+   "itens": [
+    "Trocar óleo e filtros",
+    "Revisar correias",
+    "Testar partida automática"
+   ]
+  },
+  "preditiva": {
+   "titulo": "Manutenção preditiva e ensaios",
+   "periodicidade": "Anual",
+   "itens": [
+    "Executar teste com carga",
+    "Analisar óleo lubrificante",
+    "Medir isolamento do alternador"
+   ]
+  }
+ }
+}

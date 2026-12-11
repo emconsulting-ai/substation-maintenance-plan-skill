@@ -1,0 +1,35 @@
+{
+ "slug": "transformador-servico-auxiliar",
+ "nome": "Transformador de serviço auxiliar",
+ "aviso": "Conteúdo genérico e ilustrativo. Substitua pelas atividades do seu plano de manutenção e do fabricante, com validação de engenharia, antes de usar em campo.",
+ "fichas": {
+  "inspecao": {
+   "titulo": "Inspeção visual",
+   "periodicidade": "Mensal",
+   "itens": [
+    "Procurar vazamentos",
+    "Verificar temperatura",
+    "Observar buchas",
+    "Avaliar ruído"
+   ]
+  },
+  "preventiva": {
+   "titulo": "Manutenção preventiva",
+   "periodicidade": "Anual",
+   "itens": [
+    "Reapertar conexões",
+    "Limpar corpo e buchas",
+    "Testar proteções próprias"
+   ]
+  },
+  "preditiva": {
+   "titulo": "Manutenção preditiva e ensaios",
+   "periodicidade": "Anual",
+   "itens": [
+    "Medir resistência de isolamento",
+    "Analisar óleo",
+    "Termografar terminais"
+   ]
+  }
+ }
+}

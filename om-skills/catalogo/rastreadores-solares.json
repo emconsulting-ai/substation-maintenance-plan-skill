@@ -1,0 +1,35 @@
+{
+ "slug": "rastreadores-solares",
+ "nome": "Rastreadores solares",
+ "aviso": "Conteúdo genérico e ilustrativo. Substitua pelas atividades do seu plano de manutenção e do fabricante, com validação de engenharia, antes de usar em campo.",
+ "fichas": {
+  "inspecao": {
+   "titulo": "Inspeção visual",
+   "periodicidade": "Mensal",
+   "itens": [
+    "Observar alinhamento das fileiras",
+    "Verificar alarmes do controlador",
+    "Checar estacas",
+    "Conferir cabos soltos"
+   ]
+  },
+  "preventiva": {
+   "titulo": "Manutenção preventiva",
+   "periodicidade": "Anual",
+   "itens": [
+    "Lubrificar mancais",
+    "Reapertar estrutura",
+    "Testar posição de defesa"
+   ]
+  },
+  "preditiva": {
+   "titulo": "Manutenção preditiva e ensaios",
+   "periodicidade": "Anual",
+   "itens": [
+    "Medir corrente dos motores",
+    "Aferir sensores de inclinação",
+    "Analisar histórico de rastreamento"
+   ]
+  }
+ }
+}

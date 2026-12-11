@@ -1,0 +1,35 @@
+{
+ "slug": "rede-cabos-mt",
+ "nome": "Rede e cabos de média tensão",
+ "aviso": "Conteúdo genérico e ilustrativo. Substitua pelas atividades do seu plano de manutenção e do fabricante, com validação de engenharia, antes de usar em campo.",
+ "fichas": {
+  "inspecao": {
+   "titulo": "Inspeção visual",
+   "periodicidade": "Mensal",
+   "itens": [
+    "Inspecionar caixas de passagem",
+    "Verificar terminações",
+    "Observar identificação dos circuitos",
+    "Checar drenagem de valas"
+   ]
+  },
+  "preventiva": {
+   "titulo": "Manutenção preventiva",
+   "periodicidade": "Anual",
+   "itens": [
+    "Limpar terminações",
+    "Vedar eletrodutos",
+    "Recompor tampas"
+   ]
+  },
+  "preditiva": {
+   "titulo": "Manutenção preditiva e ensaios",
+   "periodicidade": "Anual",
+   "itens": [
+    "Termografar terminações",
+    "Medir resistência de isolamento",
+    "Executar ensaio de baixa frequência"
+   ]
+  }
+ }
+}

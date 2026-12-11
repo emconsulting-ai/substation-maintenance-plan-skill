@@ -1,0 +1,36 @@
+{
+ "slug": "transformador-elevador",
+ "nome": "Transformador elevador a óleo",
+ "aviso": "Conteúdo genérico e ilustrativo. Substitua pelas atividades do seu plano de manutenção e do fabricante, com validação de engenharia, antes de usar em campo.",
+ "fichas": {
+  "inspecao": {
+   "titulo": "Inspeção visual",
+   "periodicidade": "Mensal",
+   "itens": [
+    "Verificar vazamentos de óleo",
+    "Conferir indicadores de nível e temperatura",
+    "Observar buchas quanto a trincas e sujeira",
+    "Avaliar ruído e vibração"
+   ]
+  },
+  "preventiva": {
+   "titulo": "Manutenção preventiva",
+   "periodicidade": "Anual",
+   "itens": [
+    "Reapertar conexões elétricas e de aterramento",
+    "Testar ventiladores e comandos",
+    "Verificar secador de ar",
+    "Limpar buchas e radiadores"
+   ]
+  },
+  "preditiva": {
+   "titulo": "Manutenção preditiva e ensaios",
+   "periodicidade": "Anual",
+   "itens": [
+    "Termografar conexões e buchas",
+    "Analisar óleo isolante",
+    "Medir resistência de isolamento"
+   ]
+  }
+ }
+}

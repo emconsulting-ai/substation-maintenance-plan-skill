@@ -1,0 +1,35 @@
+{
+ "slug": "patio-subestacao",
+ "nome": "Estruturas do pátio da subestação",
+ "aviso": "Conteúdo genérico e ilustrativo. Substitua pelas atividades do seu plano de manutenção e do fabricante, com validação de engenharia, antes de usar em campo.",
+ "fichas": {
+  "inspecao": {
+   "titulo": "Inspeção visual",
+   "periodicidade": "Mensal",
+   "itens": [
+    "Observar corrosão",
+    "Verificar brita e drenagem",
+    "Conferir cercas e portões",
+    "Checar canaletas"
+   ]
+  },
+  "preventiva": {
+   "titulo": "Manutenção preventiva",
+   "periodicidade": "Anual",
+   "itens": [
+    "Retocar pintura",
+    "Reapertar parafusos",
+    "Limpar canaletas"
+   ]
+  },
+  "preditiva": {
+   "titulo": "Manutenção preditiva e ensaios",
+   "periodicidade": "Anual",
+   "itens": [
+    "Medir espessura de galvanização",
+    "Inspecionar fundações",
+    "Medir tensão de toque e passo"
+   ]
+  }
+ }
+}

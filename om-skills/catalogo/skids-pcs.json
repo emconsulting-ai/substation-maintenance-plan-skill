@@ -1,0 +1,35 @@
+{
+ "slug": "skids-pcs",
+ "nome": "Skids e sistemas de conversão de potência",
+ "aviso": "Conteúdo genérico e ilustrativo. Substitua pelas atividades do seu plano de manutenção e do fabricante, com validação de engenharia, antes de usar em campo.",
+ "fichas": {
+  "inspecao": {
+   "titulo": "Inspeção visual",
+   "periodicidade": "Mensal",
+   "itens": [
+    "Observar base e estrutura",
+    "Verificar vazamentos",
+    "Conferir climatização",
+    "Checar sinalização"
+   ]
+  },
+  "preventiva": {
+   "titulo": "Manutenção preventiva",
+   "periodicidade": "Anual",
+   "itens": [
+    "Limpar compartimentos",
+    "Reapertar conexões",
+    "Revisar vedações"
+   ]
+  },
+  "preditiva": {
+   "titulo": "Manutenção preditiva e ensaios",
+   "periodicidade": "Anual",
+   "itens": [
+    "Termografar quadros",
+    "Analisar óleo do transformador",
+    "Medir isolamento"
+   ]
+  }
+ }
+}

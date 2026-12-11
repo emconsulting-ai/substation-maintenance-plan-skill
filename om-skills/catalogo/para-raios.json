@@ -1,0 +1,35 @@
+{
+ "slug": "para-raios",
+ "nome": "Para-raios",
+ "aviso": "Conteúdo genérico e ilustrativo. Substitua pelas atividades do seu plano de manutenção e do fabricante, com validação de engenharia, antes de usar em campo.",
+ "fichas": {
+  "inspecao": {
+   "titulo": "Inspeção visual",
+   "periodicidade": "Mensal",
+   "itens": [
+    "Observar invólucro quanto a danos",
+    "Ler contador de descargas",
+    "Verificar cabo de aterramento",
+    "Checar inclinação"
+   ]
+  },
+  "preventiva": {
+   "titulo": "Manutenção preventiva",
+   "periodicidade": "Anual",
+   "itens": [
+    "Limpar invólucro",
+    "Reapertar conexões",
+    "Substituir identificação ilegível"
+   ]
+  },
+  "preditiva": {
+   "titulo": "Manutenção preditiva e ensaios",
+   "periodicidade": "Anual",
+   "itens": [
+    "Medir corrente de fuga",
+    "Termografar o corpo",
+    "Medir resistência de isolamento"
+   ]
+  }
+ }
+}

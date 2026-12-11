@@ -1,0 +1,35 @@
+{
+ "slug": "quadros-bt",
+ "nome": "Quadros elétricos de baixa tensão",
+ "aviso": "Conteúdo genérico e ilustrativo. Substitua pelas atividades do seu plano de manutenção e do fabricante, com validação de engenharia, antes de usar em campo.",
+ "fichas": {
+  "inspecao": {
+   "titulo": "Inspeção visual",
+   "periodicidade": "Mensal",
+   "itens": [
+    "Conferir identificação",
+    "Verificar sinalizadores",
+    "Observar sinais de aquecimento",
+    "Checar vedação"
+   ]
+  },
+  "preventiva": {
+   "titulo": "Manutenção preventiva",
+   "periodicidade": "Anual",
+   "itens": [
+    "Limpar interior",
+    "Reapertar bornes",
+    "Testar dispositivos diferenciais"
+   ]
+  },
+  "preditiva": {
+   "titulo": "Manutenção preditiva e ensaios",
+   "periodicidade": "Anual",
+   "itens": [
+    "Termografar sob carga",
+    "Medir tensões e equilíbrio de fases",
+    "Medir isolamento"
+   ]
+  }
+ }
+}

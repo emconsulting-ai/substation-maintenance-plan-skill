@@ -1,0 +1,35 @@
+{
+ "slug": "sala-controle-paineis",
+ "nome": "Sala de controle e painéis",
+ "aviso": "Conteúdo genérico e ilustrativo. Substitua pelas atividades do seu plano de manutenção e do fabricante, com validação de engenharia, antes de usar em campo.",
+ "fichas": {
+  "inspecao": {
+   "titulo": "Inspeção visual",
+   "periodicidade": "Mensal",
+   "itens": [
+    "Verificar climatização",
+    "Observar alarmes ativos",
+    "Conferir iluminação de emergência",
+    "Checar organização de cabos"
+   ]
+  },
+  "preventiva": {
+   "titulo": "Manutenção preventiva",
+   "periodicidade": "Anual",
+   "itens": [
+    "Limpar painéis",
+    "Reapertar bornes",
+    "Testar nobreak"
+   ]
+  },
+  "preditiva": {
+   "titulo": "Manutenção preditiva e ensaios",
+   "periodicidade": "Anual",
+   "itens": [
+    "Termografar painéis",
+    "Medir temperatura e umidade",
+    "Testar redundância de rede"
+   ]
+  }
+ }
+}

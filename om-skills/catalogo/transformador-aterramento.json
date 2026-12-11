@@ -1,0 +1,35 @@
+{
+ "slug": "transformador-aterramento",
+ "nome": "Transformador de aterramento",
+ "aviso": "Conteúdo genérico e ilustrativo. Substitua pelas atividades do seu plano de manutenção e do fabricante, com validação de engenharia, antes de usar em campo.",
+ "fichas": {
+  "inspecao": {
+   "titulo": "Inspeção visual",
+   "periodicidade": "Mensal",
+   "itens": [
+    "Procurar vazamentos",
+    "Observar pintura e corrosão",
+    "Conferir aterramento aparente",
+    "Verificar nível de óleo"
+   ]
+  },
+  "preventiva": {
+   "titulo": "Manutenção preventiva",
+   "periodicidade": "Anual",
+   "itens": [
+    "Reapertar terminais",
+    "Limpar isoladores",
+    "Revisar caixa de ligação"
+   ]
+  },
+  "preditiva": {
+   "titulo": "Manutenção preditiva e ensaios",
+   "periodicidade": "Anual",
+   "itens": [
+    "Medir resistência de isolamento",
+    "Termografar conexões",
+    "Medir resistência ôhmica"
+   ]
+  }
+ }
+}

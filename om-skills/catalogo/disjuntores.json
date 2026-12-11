@@ -1,0 +1,35 @@
+{
+ "slug": "disjuntores",
+ "nome": "Disjuntores de alta tensão",
+ "aviso": "Conteúdo genérico e ilustrativo. Substitua pelas atividades do seu plano de manutenção e do fabricante, com validação de engenharia, antes de usar em campo.",
+ "fichas": {
+  "inspecao": {
+   "titulo": "Inspeção visual",
+   "periodicidade": "Mensal",
+   "itens": [
+    "Conferir pressão do meio isolante",
+    "Ler contador de operações",
+    "Verificar armário de comando",
+    "Observar indicador de mola"
+   ]
+  },
+  "preventiva": {
+   "titulo": "Manutenção preventiva",
+   "periodicidade": "Anual",
+   "itens": [
+    "Lubrificar mecanismo",
+    "Testar bobinas de abertura e fechamento",
+    "Reapertar bornes"
+   ]
+  },
+  "preditiva": {
+   "titulo": "Manutenção preditiva e ensaios",
+   "periodicidade": "Anual",
+   "itens": [
+    "Medir tempos de operação",
+    "Medir resistência de contato",
+    "Analisar gás isolante"
+   ]
+  }
+ }
+}

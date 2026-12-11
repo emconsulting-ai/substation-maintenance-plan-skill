@@ -1,0 +1,35 @@
+{
+ "slug": "transformador-corrente",
+ "nome": "Transformador de corrente",
+ "aviso": "Conteúdo genérico e ilustrativo. Substitua pelas atividades do seu plano de manutenção e do fabricante, com validação de engenharia, antes de usar em campo.",
+ "fichas": {
+  "inspecao": {
+   "titulo": "Inspeção visual",
+   "periodicidade": "Mensal",
+   "itens": [
+    "Procurar vazamentos",
+    "Observar nível de óleo",
+    "Verificar isolador",
+    "Conferir caixa secundária"
+   ]
+  },
+  "preventiva": {
+   "titulo": "Manutenção preventiva",
+   "periodicidade": "Anual",
+   "itens": [
+    "Reapertar terminais primários e secundários",
+    "Limpar isolador",
+    "Vedar caixa de ligação"
+   ]
+  },
+  "preditiva": {
+   "titulo": "Manutenção preditiva e ensaios",
+   "periodicidade": "Anual",
+   "itens": [
+    "Medir resistência de isolamento",
+    "Ensaiar relação de transformação",
+    "Medir fator de potência da isolação"
+   ]
+  }
+ }
+}

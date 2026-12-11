@@ -1,0 +1,35 @@
+{
+ "slug": "oleo-isolante",
+ "nome": "Óleo isolante",
+ "aviso": "Conteúdo genérico e ilustrativo. Substitua pelas atividades do seu plano de manutenção e do fabricante, com validação de engenharia, antes de usar em campo.",
+ "fichas": {
+  "inspecao": {
+   "titulo": "Inspeção visual",
+   "periodicidade": "Mensal",
+   "itens": [
+    "Conferir ponto de coleta",
+    "Verificar frascos e seringas",
+    "Observar cor da amostra",
+    "Registrar temperatura"
+   ]
+  },
+  "preventiva": {
+   "titulo": "Manutenção preventiva",
+   "periodicidade": "Anual",
+   "itens": [
+    "Coletar amostra",
+    "Identificar e acondicionar",
+    "Enviar ao laboratório"
+   ]
+  },
+  "preditiva": {
+   "titulo": "Manutenção preditiva e ensaios",
+   "periodicidade": "Anual",
+   "itens": [
+    "Analisar gases dissolvidos",
+    "Medir rigidez dielétrica",
+    "Medir teor de água"
+   ]
+  }
+ }
+}

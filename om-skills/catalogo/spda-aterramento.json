@@ -1,0 +1,35 @@
+{
+ "slug": "spda-aterramento",
+ "nome": "SPDA e aterramento",
+ "aviso": "Conteúdo genérico e ilustrativo. Substitua pelas atividades do seu plano de manutenção e do fabricante, com validação de engenharia, antes de usar em campo.",
+ "fichas": {
+  "inspecao": {
+   "titulo": "Inspeção visual",
+   "periodicidade": "Mensal",
+   "itens": [
+    "Verificar captores",
+    "Observar descidas",
+    "Conferir caixas de inspeção",
+    "Procurar conexões rompidas"
+   ]
+  },
+  "preventiva": {
+   "titulo": "Manutenção preventiva",
+   "periodicidade": "Anual",
+   "itens": [
+    "Reapertar conectores",
+    "Tratar oxidação",
+    "Recompor proteções mecânicas"
+   ]
+  },
+  "preditiva": {
+   "titulo": "Manutenção preditiva e ensaios",
+   "periodicidade": "Anual",
+   "itens": [
+    "Medir continuidade",
+    "Medir resistência de aterramento",
+    "Avaliar equipotencialização"
+   ]
+  }
+ }
+}

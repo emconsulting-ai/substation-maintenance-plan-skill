@@ -1,0 +1,35 @@
+{
+ "slug": "modulos-fotovoltaicos",
+ "nome": "Módulos fotovoltaicos",
+ "aviso": "Conteúdo genérico e ilustrativo. Substitua pelas atividades do seu plano de manutenção e do fabricante, com validação de engenharia, antes de usar em campo.",
+ "fichas": {
+  "inspecao": {
+   "titulo": "Inspeção visual",
+   "periodicidade": "Mensal",
+   "itens": [
+    "Procurar vidros trincados",
+    "Observar sujidade e sombreamento",
+    "Verificar conectores",
+    "Checar fixação"
+   ]
+  },
+  "preventiva": {
+   "titulo": "Manutenção preventiva",
+   "periodicidade": "Anual",
+   "itens": [
+    "Lavar módulos",
+    "Reorganizar cabos",
+    "Reapertar grampos"
+   ]
+  },
+  "preditiva": {
+   "titulo": "Manutenção preditiva e ensaios",
+   "periodicidade": "Anual",
+   "itens": [
+    "Traçar curva I-V por amostragem",
+    "Termografar com drone",
+    "Fazer eletroluminescência"
+   ]
+  }
+ }
+}

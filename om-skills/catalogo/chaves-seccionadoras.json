@@ -1,0 +1,35 @@
+{
+ "slug": "chaves-seccionadoras",
+ "nome": "Chaves seccionadoras",
+ "aviso": "Conteúdo genérico e ilustrativo. Substitua pelas atividades do seu plano de manutenção e do fabricante, com validação de engenharia, antes de usar em campo.",
+ "fichas": {
+  "inspecao": {
+   "titulo": "Inspeção visual",
+   "periodicidade": "Mensal",
+   "itens": [
+    "Observar alinhamento das lâminas",
+    "Verificar isoladores",
+    "Conferir travas e cadeados",
+    "Checar placas de identificação"
+   ]
+  },
+  "preventiva": {
+   "titulo": "Manutenção preventiva",
+   "periodicidade": "Anual",
+   "itens": [
+    "Lubrificar articulações",
+    "Ajustar contatos",
+    "Testar intertravamentos"
+   ]
+  },
+  "preditiva": {
+   "titulo": "Manutenção preditiva e ensaios",
+   "periodicidade": "Anual",
+   "itens": [
+    "Termografar contatos",
+    "Medir resistência de contato",
+    "Medir esforço de manobra"
+   ]
+  }
+ }
+}

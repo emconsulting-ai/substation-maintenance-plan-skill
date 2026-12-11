@@ -1,0 +1,35 @@
+{
+ "slug": "transformador-potencial",
+ "nome": "Transformador de potencial",
+ "aviso": "Conteúdo genérico e ilustrativo. Substitua pelas atividades do seu plano de manutenção e do fabricante, com validação de engenharia, antes de usar em campo.",
+ "fichas": {
+  "inspecao": {
+   "titulo": "Inspeção visual",
+   "periodicidade": "Mensal",
+   "itens": [
+    "Procurar vazamentos",
+    "Observar isolador",
+    "Verificar aterramento",
+    "Conferir fusíveis secundários"
+   ]
+  },
+  "preventiva": {
+   "titulo": "Manutenção preventiva",
+   "periodicidade": "Anual",
+   "itens": [
+    "Reapertar terminais",
+    "Limpar isolador",
+    "Revisar vedações"
+   ]
+  },
+  "preditiva": {
+   "titulo": "Manutenção preditiva e ensaios",
+   "periodicidade": "Anual",
+   "itens": [
+    "Ensaiar relação e polaridade",
+    "Medir resistência de isolamento",
+    "Medir capacitância"
+   ]
+  }
+ }
+}

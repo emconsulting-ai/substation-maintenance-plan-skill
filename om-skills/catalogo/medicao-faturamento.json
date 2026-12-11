@@ -1,0 +1,35 @@
+{
+ "slug": "medicao-faturamento",
+ "nome": "Medição e faturamento",
+ "aviso": "Conteúdo genérico e ilustrativo. Substitua pelas atividades do seu plano de manutenção e do fabricante, com validação de engenharia, antes de usar em campo.",
+ "fichas": {
+  "inspecao": {
+   "titulo": "Inspeção visual",
+   "periodicidade": "Mensal",
+   "itens": [
+    "Conferir lacres",
+    "Ler mostradores",
+    "Verificar comunicação",
+    "Observar aterramento"
+   ]
+  },
+  "preventiva": {
+   "titulo": "Manutenção preventiva",
+   "periodicidade": "Anual",
+   "itens": [
+    "Reapertar bornes",
+    "Limpar painel",
+    "Salvar memória de massa"
+   ]
+  },
+  "preditiva": {
+   "titulo": "Manutenção preditiva e ensaios",
+   "periodicidade": "Anual",
+   "itens": [
+    "Aferir medidores",
+    "Comparar medição principal e retaguarda",
+    "Verificar relação dos instrumentos"
+   ]
+  }
+ }
+}

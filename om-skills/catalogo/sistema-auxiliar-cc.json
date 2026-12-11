@@ -1,0 +1,35 @@
+{
+ "slug": "sistema-auxiliar-cc",
+ "nome": "Sistema auxiliar em corrente contínua",
+ "aviso": "Conteúdo genérico e ilustrativo. Substitua pelas atividades do seu plano de manutenção e do fabricante, com validação de engenharia, antes de usar em campo.",
+ "fichas": {
+  "inspecao": {
+   "titulo": "Inspeção visual",
+   "periodicidade": "Mensal",
+   "itens": [
+    "Observar baterias quanto a estufamento",
+    "Ler tensão do retificador",
+    "Verificar ventilação",
+    "Checar alarmes"
+   ]
+  },
+  "preventiva": {
+   "titulo": "Manutenção preventiva",
+   "periodicidade": "Anual",
+   "itens": [
+    "Limpar polos",
+    "Reapertar interligações",
+    "Revisar retificador"
+   ]
+  },
+  "preditiva": {
+   "titulo": "Manutenção preditiva e ensaios",
+   "periodicidade": "Anual",
+   "itens": [
+    "Medir tensão por elemento",
+    "Medir impedância interna",
+    "Executar teste de descarga"
+   ]
+  }
+ }
+}

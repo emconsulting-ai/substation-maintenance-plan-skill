@@ -1,0 +1,35 @@
+{
+ "slug": "protecao-supervisao",
+ "nome": "Proteção e supervisão",
+ "aviso": "Conteúdo genérico e ilustrativo. Substitua pelas atividades do seu plano de manutenção e do fabricante, com validação de engenharia, antes de usar em campo.",
+ "fichas": {
+  "inspecao": {
+   "titulo": "Inspeção visual",
+   "periodicidade": "Mensal",
+   "itens": [
+    "Ler eventos dos relés",
+    "Verificar sincronismo de horário",
+    "Conferir comunicação",
+    "Observar alarmes"
+   ]
+  },
+  "preventiva": {
+   "titulo": "Manutenção preventiva",
+   "periodicidade": "Anual",
+   "itens": [
+    "Salvar cópia dos ajustes",
+    "Limpar equipamentos",
+    "Testar sinalizações"
+   ]
+  },
+  "preditiva": {
+   "titulo": "Manutenção preditiva e ensaios",
+   "periodicidade": "Anual",
+   "itens": [
+    "Injetar corrente e tensão nos relés",
+    "Testar atuação de disjuntores",
+    "Conferir pontos do supervisório"
+   ]
+  }
+ }
+}

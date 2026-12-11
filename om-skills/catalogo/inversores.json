@@ -1,0 +1,35 @@
+{
+ "slug": "inversores",
+ "nome": "Inversores",
+ "aviso": "Conteúdo genérico e ilustrativo. Substitua pelas atividades do seu plano de manutenção e do fabricante, com validação de engenharia, antes de usar em campo.",
+ "fichas": {
+  "inspecao": {
+   "titulo": "Inspeção visual",
+   "periodicidade": "Mensal",
+   "itens": [
+    "Ler alarmes",
+    "Verificar filtros de ar",
+    "Observar vedações",
+    "Conferir ruído dos ventiladores"
+   ]
+  },
+  "preventiva": {
+   "titulo": "Manutenção preventiva",
+   "periodicidade": "Anual",
+   "itens": [
+    "Limpar filtros",
+    "Reapertar terminais CC e CA",
+    "Atualizar parâmetros conforme fabricante"
+   ]
+  },
+  "preditiva": {
+   "titulo": "Manutenção preditiva e ensaios",
+   "periodicidade": "Anual",
+   "itens": [
+    "Termografar conexões",
+    "Comparar rendimento entre unidades",
+    "Testar proteções"
+   ]
+  }
+ }
+}

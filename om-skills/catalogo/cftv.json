@@ -1,0 +1,35 @@
+{
+ "slug": "cftv",
+ "nome": "CFTV",
+ "aviso": "Conteúdo genérico e ilustrativo. Substitua pelas atividades do seu plano de manutenção e do fabricante, com validação de engenharia, antes de usar em campo.",
+ "fichas": {
+  "inspecao": {
+   "titulo": "Inspeção visual",
+   "periodicidade": "Mensal",
+   "itens": [
+    "Conferir imagem das câmeras",
+    "Verificar gravação",
+    "Observar suportes",
+    "Checar acessos"
+   ]
+  },
+  "preventiva": {
+   "titulo": "Manutenção preventiva",
+   "periodicidade": "Anual",
+   "itens": [
+    "Limpar lentes",
+    "Reapertar conexões",
+    "Revisar fontes"
+   ]
+  },
+  "preditiva": {
+   "titulo": "Manutenção preditiva e ensaios",
+   "periodicidade": "Anual",
+   "itens": [
+    "Medir qualidade de enlace",
+    "Testar autonomia do nobreak",
+    "Auditar retenção de imagens"
+   ]
+  }
+ }
+}

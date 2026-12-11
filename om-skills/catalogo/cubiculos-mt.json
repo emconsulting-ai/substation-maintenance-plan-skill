@@ -1,0 +1,35 @@
+{
+ "slug": "cubiculos-mt",
+ "nome": "Cubículos de média tensão",
+ "aviso": "Conteúdo genérico e ilustrativo. Substitua pelas atividades do seu plano de manutenção e do fabricante, com validação de engenharia, antes de usar em campo.",
+ "fichas": {
+  "inspecao": {
+   "titulo": "Inspeção visual",
+   "periodicidade": "Mensal",
+   "itens": [
+    "Conferir sinalizações",
+    "Verificar resistências de aquecimento",
+    "Observar ruídos de descarga",
+    "Checar portas e travas"
+   ]
+  },
+  "preventiva": {
+   "titulo": "Manutenção preventiva",
+   "periodicidade": "Anual",
+   "itens": [
+    "Limpar compartimentos",
+    "Reapertar barramentos",
+    "Testar intertravamentos"
+   ]
+  },
+  "preditiva": {
+   "titulo": "Manutenção preditiva e ensaios",
+   "periodicidade": "Anual",
+   "itens": [
+    "Termografar por janelas de inspeção",
+    "Medir descargas parciais",
+    "Medir resistência de isolamento"
+   ]
+  }
+ }
+}

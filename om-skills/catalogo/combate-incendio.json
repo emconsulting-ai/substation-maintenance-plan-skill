@@ -1,0 +1,35 @@
+{
+ "slug": "combate-incendio",
+ "nome": "Sistema de combate a incêndio",
+ "aviso": "Conteúdo genérico e ilustrativo. Substitua pelas atividades do seu plano de manutenção e do fabricante, com validação de engenharia, antes de usar em campo.",
+ "fichas": {
+  "inspecao": {
+   "titulo": "Inspeção visual",
+   "periodicidade": "Mensal",
+   "itens": [
+    "Verificar manômetros dos extintores",
+    "Conferir lacres",
+    "Observar sinalização",
+    "Checar acessos desobstruídos"
+   ]
+  },
+  "preventiva": {
+   "titulo": "Manutenção preventiva",
+   "periodicidade": "Anual",
+   "itens": [
+    "Recarregar extintores vencidos",
+    "Limpar detectores",
+    "Testar acionadores"
+   ]
+  },
+  "preditiva": {
+   "titulo": "Manutenção preditiva e ensaios",
+   "periodicidade": "Anual",
+   "itens": [
+    "Ensaiar hidrostaticamente conforme norma",
+    "Testar central de alarme",
+    "Medir autonomia da iluminação"
+   ]
+  }
+ }
+}
